@@ -14,6 +14,7 @@
 - [5월 4일 목요일](https://github.com/MofMof-KR/MofMof-FE/wiki/23%EB%85%84-05%EC%9B%94-04%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [5월 7일 일요일](https://github.com/MofMof-KR/MofMof-FE/wiki/23%EB%85%84-05%EC%9B%94-07%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [5월 9일 화요일](https://github.com/MofMof-KR/MofMof-FE/wiki/23%EB%85%84-05%EC%9B%94-09%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
+- [5월 11일 목요일](https://github.com/MofMof-KR/MofMof-FE/wiki/23%EB%85%84-05%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 </details>
 
 <details>
